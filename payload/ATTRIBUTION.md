@@ -6,7 +6,7 @@
 
 ## O*NET
 
-This product incorporates information from the O*NET Database by the U.S.
+This product incorporates information from the O*NET® 30.3 Database by the U.S.
 Department of Labor, Employment and Training Administration (USDOL/ETA). Used
 under the CC BY 4.0 license.
 
@@ -15,12 +15,12 @@ O*NET® is a trademark of USDOL/ETA.
 CareerAtlas has modified all or some of this information. USDOL/ETA has not
 approved, endorsed, or tested these modifications.
 
-- **Source:** O*NET Database, USDOL/ETA — <https://www.onetcenter.org/database.html>
+- **Source:** O*NET® 30.3 Database, USDOL/ETA — <https://www.onetcenter.org/database.html>
 - **License:** CC BY 4.0 — <https://creativecommons.org/licenses/by/4.0/>
 - **Release used:** `30.3`
 - **Archive SHA-256:** `7758ec966fd91895b3d290b83c9f1f1d46730d37fdda4faac67104d1c0d2a780`
 - **Downloaded:** `2026-08-16T19:00:36Z`
-- **Generated:** `2026-12-16T12:28:19Z` by pipeline version `0.1.0`
+- **Generated:** `2026-12-17T11:59:35Z` by pipeline version `0.1.0`
 
 ### Modifications made
 
